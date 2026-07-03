@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "omlx/Ornith-1.0-9B-mlx-4Bit",
+  "small_model": "omlx/Ornith-1.0-9B-mlx-4Bit",
+  "enabled_providers": ["omlx"],
+  "provider": {
+    "omlx": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "oMLX (local)",
+      "options": {
+        "baseURL": "http://host.docker.internal:8000/v1"
+      },
+      "models": {
+        "Ornith-1.0-9B-mlx-4Bit": { "name": "Ornith 1.0 9B (MLX 4-bit)" },
+        "gemma-4-26b-a4b-it-4bit": { "name": "Gemma 4 26B IT (4-bit)" },
+        "Qwen3-Embedding-4B-4bit-DWQ": { "name": "Qwen3 Embedding 4B" },
+        "whisper-large-v3-turbo": { "name": "Whisper Large V3 Turbo" },
+        "Unlimited-OCR-MLX": { "name": "Unlimited OCR MLX" }
+      }
+    }
+  }
+}
